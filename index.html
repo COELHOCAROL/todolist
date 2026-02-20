@@ -2,13 +2,14 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Sistema de Tarefas</title>
+    <title>Lista de Tarefas ✏️ </title>
     <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Antique+B1&display=swap" rel="stylesheet">
 
     <div class="container">
-        <h1>Lista de Tarefas</h1>
+        <h1>LISTA DE TAREFAS 📝 </h1>
     <!-- Tabela para exibir as tarefas -->
         <table id="tabela-tarefas">
             <thead>
@@ -30,7 +31,7 @@
             </tfoot>
         </table>
 <!-- Botão para abrir o modal de inclusão de tarefas -->
-        <button id="btn-incluir" onclick="abrirModal()">Incluir Tarefa</button>
+        <button class="button-16" role="button" onclick="abrirModal()">Incluir Tarefa</button>
     </div>
 
 <!-- Modal para inclusão de tarefas -->
@@ -42,8 +43,8 @@
             <input type="date" id="data">
             <div class="modal-actions">
                 <!-- Botões para salvar ou cancelar a inclusão da tarefa -->
-                <button onclick="salvarTarefa()">Salvar</button>
-                <button onclick="fecharModal()">Cancelar</button>
+                <button class="button-16" role="button" onclick="salvarTarefa()">Salvar</button>
+                <button class="button-16" role="button" onclick="fecharModal()">Cancelar</button>
             </div>
         </div>
     </div>

@@ -30,7 +30,7 @@ window.carregarTarefas = async function() {
         
         // Regra do teste: se o custo for >= 1000, a linha fica amarela
         if (tarefa.custo >= 1000) {
-            linha.style.backgroundColor = 'yellow'; // Ou adicione uma classe CSS
+            linha.style.backgroundColor = '#ffda60'; 
         }
 
         linha.innerHTML = `
@@ -39,10 +39,10 @@ window.carregarTarefas = async function() {
             <td>R$ ${parseFloat(tarefa.custo).toFixed(2)}</td>
             <td>${tarefa.data_limite}</td>
             <td>
-                <button onclick="subirTarefa(${tarefa.id})">⬆️</button>
-                <button onclick="descerTarefa(${tarefa.id})">⬇️</button>
-                <button onclick="prepararEdicao(${tarefa.id})">✏️</button>
-                <button onclick="deletarTarefa(${tarefa.id})">🗑️</button>
+                <button class="button-16" role="button" onclick="subirTarefa(${tarefa.id})">⬆️</button>
+                <button class="button-16" role="button" onclick="descerTarefa(${tarefa.id})">⬇️</button>
+                <button class="button-16" role="button" onclick="prepararEdicao(${tarefa.id})">✏️</button>
+                <button class="button-16" role="button" onclick="deletarTarefa(${tarefa.id})">🗑️</button>
             </td>
         `;
         corpoTabela.appendChild(linha);
@@ -75,7 +75,7 @@ window.deletarTarefa = async function(id) {
 window.abrirModal = function() {
     const modal = document.getElementById('modal');
     modal.classList.remove('modal-hidden'); // Mostra o modal
-    document.getElementById('modal-titulo').innerText = 'Incluir Tarefa';
+    document.getElementById('modal-titulo').innerText = 'INCLUIR TAREFA';
     limparFormulario();
 }
 
@@ -162,7 +162,7 @@ window.prepararEdicao = async function(id) {
         document.getElementById('data').value = data.data_limite;
         
         // Muda o título do modal e abre
-        document.getElementById('modal-titulo').innerText = 'Editar Tarefa';
+        document.getElementById('modal-titulo').innerText = 'EDITAR TAREFA';
         document.getElementById('modal').classList.remove('modal-hidden');
     }
 };
