@@ -9,7 +9,7 @@
 
     <div class="container">
         <h1>Lista de Tarefas</h1>
-        
+    <!-- Tabela para exibir as tarefas -->
         <table id="tabela-tarefas">
             <thead>
                 <tr>
@@ -29,10 +29,11 @@
                 </tr>
             </tfoot>
         </table>
-
+<!-- Botão para abrir o modal de inclusão de tarefas -->
         <button id="btn-incluir" onclick="abrirModal()">Incluir Tarefa</button>
     </div>
 
+<!-- Modal para inclusão de tarefas -->
     <div id="modal" class="modal-hidden">
         <div class="modal-content">
             <h2 id="modal-titulo">Nova Tarefa</h2>
@@ -40,12 +41,13 @@
             <input type="number" id="custo" placeholder="Custo (Ex: 1000.50)" step="0.01">
             <input type="date" id="data">
             <div class="modal-actions">
+                <!-- Botões para salvar ou cancelar a inclusão da tarefa -->
                 <button onclick="salvarTarefa()">Salvar</button>
                 <button onclick="fecharModal()">Cancelar</button>
             </div>
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
 </body>
 </html>
